@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Shutter
+Name[da]=Shutter
+GenericName=Camera
+GenericName[da]=Kamera
+Comment=Take photos and clips with your camera
+Comment[da]=Tag billeder og klip med dit kamera
+Exec=shutter
+Icon=shutter
+Terminal=false
+Categories=AudioVideo;
+Keywords=photo;picture;video;clip;webcam;
+Keywords[da]=foto;billede;video;klip;webcam;
+StartupWMClass=shutter

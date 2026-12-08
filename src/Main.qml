@@ -712,33 +712,42 @@ ApplicationWindow {
         background: Rectangle { color: win.surface; radius: win.radius; border.color: win.border }
         Overlay.modal: Rectangle { color: "#99000000" }
         standardButtons: Dialog.Close
-        RowLayout {
+        ColumnLayout {
             LayoutMirroring.enabled: win.rightToLeft
             LayoutMirroring.childrenInherit: true
-            spacing: 44
-            ShortcutList {
-                Layout.alignment: Qt.AlignTop
-                heading: qsTr("Taking pictures")
-                lines: [
-                    ["Space", qsTr("Take a photo or start and stop a clip")],
-                    ["P / V", qsTr("Photo or video")],
-                    ["T", qsTr("Timer: off, 3 s, 10 s")],
-                    ["Esc", qsTr("Cancel the countdown")],
-                    ["M", qsTr("Mirror the preview")],
-                    ["A", qsTr("Sound with clips")],
-                    ["O", qsTr("Open the last shot")],
-                    ["F", qsTr("Full screen")],
-                    ["Q", qsTr("Quit (Ctrl+Q, Ctrl+W)")],
-                    ["?", qsTr("These shortcuts (F1)")]
-                ]
+            spacing: 18
+            RowLayout {
+                spacing: 44
+                ShortcutList {
+                    Layout.alignment: Qt.AlignTop
+                    heading: qsTr("Taking pictures")
+                    lines: [
+                        ["Space", qsTr("Take a photo or start and stop a clip")],
+                        ["P / V", qsTr("Photo or video")],
+                        ["T", qsTr("Timer: off, 3 s, 10 s")],
+                        ["Esc", qsTr("Cancel the countdown")],
+                        ["M", qsTr("Mirror the preview")]
+                    ]
+                }
+                ShortcutList {
+                    Layout.alignment: Qt.AlignTop
+                    heading: qsTr("The window")
+                    lines: [
+                        ["A", qsTr("Sound with clips")],
+                        ["O", qsTr("Open the last shot")],
+                        ["F", qsTr("Full screen")],
+                        ["Q", qsTr("Quit (Ctrl+Q, Ctrl+W)")],
+                        ["?", qsTr("These shortcuts (F1)")]
+                    ]
+                }
             }
-            ShortcutList {
-                Layout.alignment: Qt.AlignTop
-                heading: qsTr("Where they go")
-                lines: [
-                    ["IMG_…", qsTr("Photos in Pictures/Shutter")],
-                    ["VID_…", qsTr("Clips in Videos/Shutter")]
-                ]
+            // Where the files land, as the app itself has it: the two folders
+            // are the user's own, so they are named rather than described.
+            Label {
+                Layout.fillWidth: true
+                text: qsTr("Photos go to %1, clips to %2.").arg(backend.photoLabel).arg(backend.videoLabel)
+                color: win.dim
+                font.pixelSize: 12
             }
         }
         onClosed: live.forceActiveFocus()

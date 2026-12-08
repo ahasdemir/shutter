@@ -5,7 +5,6 @@
   "Camera: %1": "Kamera: %1",
   "Can't write to %1.": "Kan ikke skrive til %1.",
   "Cancel the countdown": "Afbryd nedtællingen",
-  "Clips in Videos/Shutter": "Klip i Videoer/Shutter",
   "Full screen": "Fuld skærm",
   "Keep going": "Fortsæt",
   "Keyboard shortcuts": "Tastaturgenveje",
@@ -19,7 +18,7 @@
   "Photo": "Foto",
   "Photo or video": "Foto eller video",
   "Photo: %1": "Foto: %1",
-  "Photos in Pictures/Shutter": "Billeder i Billeder/Shutter",
+  "Photos go to %1, clips to %2.": "Billeder gemmes i %1, klip i %2.",
   "Quit (Ctrl+Q, Ctrl+W)": "Afslut (Ctrl+Q, Ctrl+W)",
   "Quitting ends this clip. It is kept once it stops.": "Afslutter du nu, stopper dette klip. Det gemmes, når det stopper.",
   "REC %1": "OPT %1",
@@ -42,10 +41,10 @@
   "That camera is no longer connected.": "Det kamera er ikke længere tilsluttet.",
   "The camera isn't ready to record yet.": "Kameraet er ikke klar til at optage endnu.",
   "The camera isn't ready to take a picture yet.": "Kameraet er ikke klar til at tage et billede endnu.",
+  "The window": "Vinduet",
   "These shortcuts (F1)": "Disse genveje (F1)",
   "Timer: %1 s": "Timer: %1 s",
   "Timer: off, 3 s, 10 s": "Timer: fra, 3 s, 10 s",
   "Video": "Video",
-  "Video: %1": "Video: %1",
-  "Where they go": "Hvor de gemmes"
+  "Video: %1": "Video: %1"
 }

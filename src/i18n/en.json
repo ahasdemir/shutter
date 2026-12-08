@@ -5,7 +5,6 @@
   "Camera: %1": "Camera: %1",
   "Can't write to %1.": "Can't write to %1.",
   "Cancel the countdown": "Cancel the countdown",
-  "Clips in Videos/Shutter": "Clips in Videos/Shutter",
   "Full screen": "Full screen",
   "Keep going": "Keep going",
   "Keyboard shortcuts": "Keyboard shortcuts",
@@ -19,7 +18,7 @@
   "Photo": "Photo",
   "Photo or video": "Photo or video",
   "Photo: %1": "Photo: %1",
-  "Photos in Pictures/Shutter": "Photos in Pictures/Shutter",
+  "Photos go to %1, clips to %2.": "Photos go to %1, clips to %2.",
   "Quit (Ctrl+Q, Ctrl+W)": "Quit (Ctrl+Q, Ctrl+W)",
   "Quitting ends this clip. It is kept once it stops.": "Quitting ends this clip. It is kept once it stops.",
   "REC %1": "REC %1",
@@ -42,10 +41,10 @@
   "That camera is no longer connected.": "That camera is no longer connected.",
   "The camera isn't ready to record yet.": "The camera isn't ready to record yet.",
   "The camera isn't ready to take a picture yet.": "The camera isn't ready to take a picture yet.",
+  "The window": "The window",
   "These shortcuts (F1)": "These shortcuts (F1)",
   "Timer: %1 s": "Timer: %1 s",
   "Timer: off, 3 s, 10 s": "Timer: off, 3 s, 10 s",
   "Video": "Video",
-  "Video: %1": "Video: %1",
-  "Where they go": "Where they go"
+  "Video: %1": "Video: %1"
 }
